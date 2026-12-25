@@ -41,9 +41,11 @@ It also covers tables people can group and filter in place, trend charts, loadin
 
 ## unslop-website
 
-It interviews you before it designs. You approve a one-screen brief, then a hero and one section, and only then does it build the rest.
+It interviews you and agrees a one-screen brief before it designs. Then it finds a memorable way to show what your product does, makes the artwork, and builds the complete site.
 
-Text is larger and scales with the screen. Your brand sets the fonts, weight, and heading sizes. Missing quotes or numbers get marked as missing, never invented.
+A redesign changes the look, not the content. Your pages, sections, words, and working demos stay, in the same order. It never invents quotes, numbers, or scenarios that have nothing to do with your product.
+
+Once the page is built, it calms it down. Two or three sections stand out and the rest stay quiet. Then it critiques its own screenshots on desktop and phone, and fixes the weakest screen first.
 
 ## Icons
 
