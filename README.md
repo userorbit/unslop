@@ -33,9 +33,11 @@ Each skill is one `SKILL.md` file, so you can also paste it into any agent that 
 
 ## unslop-admin
 
-It cuts first, then fixes layout, type, color, and states, in that order. Your design tokens and shared components win over the skill's defaults. Text is small and fixed, with 13px as the base.
+It cuts first, then fixes layout, type, copy, color, and components. Polish and states come last. Your design tokens and shared components win over the skill's defaults. Text is small and fixed, with 13px as the base.
 
-It keeps every feature. Rare controls move to a menu instead of disappearing.
+It keeps every feature. Rare controls move to a menu instead of disappearing. Import and export wait behind the three dots unless they are the core of your product.
+
+It also covers tables people can group and filter in place, trend charts, loading shimmer, and empty and error states.
 
 ## unslop-website
 
